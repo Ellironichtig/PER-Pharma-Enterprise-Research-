@@ -1,0 +1,47 @@
+{
+  "name": "pharma-enterprise-platform",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "华润江中制药企业研究与交互式数据可视化平台",
+  "scripts": {
+    "predev": "python3 tools/build_platform_data.py",
+    "dev": "vite",
+    "prebuild": "python3 tools/build_platform_data.py",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "build:offline": "python3 tools/build_offline.py",
+    "smoke:offline": "node tests/offline-smoke.mjs",
+    "test:offline": "npm run build:offline && node tests/offline-smoke.mjs",
+    "pretest": "python3 tools/build_platform_data.py",
+    "test": "vitest run",
+    "presmoke": "npm run build",
+    "smoke": "node tests/e2e-smoke.mjs",
+    "test:e2e": "npm run smoke",
+    "validate": "python3 ../tools/validate_data.py && python3 tools/build_platform_data.py"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.6.1",
+    "@xyflow/react": "^12.3.5",
+    "antd": "^5.22.7",
+    "echarts": "^5.6.0",
+    "echarts-for-react": "^3.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "playwright-core": "^1.66.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.7",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^2.1.8"
+  }
+}

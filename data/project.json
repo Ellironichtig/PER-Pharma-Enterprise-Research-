@@ -1,0 +1,176 @@
+{
+  "schema": "pharma-enterprise-research/project-v1",
+  "title": "华润江中 × 健胃消食片",
+  "kicker": "AI辅助制药企业调研与药品生产可视化",
+  "subtitle": "从公开资料、药典标准与设备证据出发，重建一种口服固体制剂的生产逻辑与质量逻辑。",
+  "course": "药学专业工程训练项目",
+  "version": "0.17.0",
+  "as_of": "2026-12-15",
+  "status": "阶段1—5、7、8完成；阶段6按用户决定略过（未开展现场走访，D-01为空）；阶段8最终报告（reports/08）完成，项目结束；项目组2026-12-16人工复查成果汇总包与来源台账（78条 human_checked=true，全部通过，无修改）；现场核实0条。",
+  "research_question": "在公开资料有限、商业工艺不公开的条件下，如何用可追溯证据解释一家中药企业的产品、工艺、设备与质量体系，并据此判断其竞争优势？",
+  "disclaimer": "本项目为课程工程训练成果，不是企业官方文件，也不代表企业立场。所有推断均已标注证据等级；未公开参数不进入企业真实参数结论。",
+  "data_policy": [
+    "A 企业官方公开数据",
+    "B 政府及监管部门公开数据",
+    "C 学术论文、专业文献与专利",
+    "D 实地走访数据（待开展）",
+    "E 行业参考数据",
+    "F 根据公开数据计算或推算",
+    "G 暂时无法获得"
+  ],
+  "modules": [
+    {
+      "id": "overview",
+      "letter": "A",
+      "label": "企业概况",
+      "short": "企业"
+    },
+    {
+      "id": "product",
+      "letter": "B",
+      "label": "药品信息",
+      "short": "产品"
+    },
+    {
+      "id": "process",
+      "letter": "C",
+      "label": "生产工艺",
+      "short": "工艺"
+    },
+    {
+      "id": "equipment",
+      "letter": "D",
+      "label": "生产设备",
+      "short": "设备"
+    },
+    {
+      "id": "quality",
+      "letter": "E",
+      "label": "GMP质量",
+      "short": "质量"
+    },
+    {
+      "id": "data",
+      "letter": "F",
+      "label": "生产数据",
+      "short": "数据"
+    },
+    {
+      "id": "advantage",
+      "letter": "G",
+      "label": "竞争优势",
+      "short": "优势"
+    },
+    {
+      "id": "sources",
+      "letter": "H",
+      "label": "来源与可信度",
+      "short": "来源"
+    }
+  ],
+  "phases": [
+    {
+      "num": 1,
+      "name": "企业筛选与可行性评估",
+      "status": "done",
+      "summary": "完成：选择华润江中与健胃消食片，完成可行性、资料来源、风险、阶段门与交接prompt。"
+    },
+    {
+      "num": 2,
+      "name": "企业及行业公开资料搜集",
+      "status": "done",
+      "summary": "完成：补充并核对2025年年报/ESG、现行药品生产许可证、GMP检查、2026年半年报、环评产能口径、名称/证券简称变更、集采与行业数据；新增26条来源；形成阶段2的01/02报告。"
+    },
+    {
+      "num": 3,
+      "name": "代表性药品筛选及专业研究",
+      "status": "done",
+      "summary": "完成：以官网2025-09-30修订版说明书、药典2025完整正文、2026年备案记录等，完成健胃消食片0.8g薄膜衣片的身份/处方/质量标准/说明书/稳定性/专利文献竞品研究；新增9条来源，总数77条；形成阶段3报告。"
+    },
+    {
+      "num": 4,
+      "name": "生产工艺、设备及参数整理",
+      "status": "done",
+      "summary": "完成：以药典2025制法、企业公开设备/A-09—A-14、MES/PAT、许可证B-16、2026年备案E-21/E-22、环评B-14和专利/文献，完成13道工序骨架、设备与产线映射、参数线索和CQA/CPP讨论；未进入阶段5。"
+    },
+    {
+      "num": 5,
+      "name": "GMP及质量管理研究",
+      "status": "done",
+      "summary": "完成：以GMP/中药制剂/CSV验证附录、中药生产监督管理专门规定、现行许可证B-16、检查公告B-02/B-10/B-11/B-12/B-13、企业公开质量体系A-01/A-02，完成22项质量要素矩阵、检查历史、C线状态、产品相关质量和数据完整性研究；修正质量负责人旧信息。"
+    },
+    {
+      "num": 6,
+      "name": "实地走访与数据核实",
+      "status": "waived",
+      "summary": "按用户决定略过：无法进行实地调研；未获企业授权，现场走访/访谈/车间观察/文件/系统演示未开展；D-01仍为空；不把公开资料写成现场核实。"
+    },
+    {
+      "num": 7,
+      "name": "数据整理及可视化开发",
+      "status": "done",
+      "summary": "公开资料版完成：更新advantages评分（10项、总体3.6/5、置信度中低）、看板阶段标签/现行说明书图片/24-36个月冲突/阶段6略过提示；重建data.js/sources.csv/process-flow.svg；完成桌面与390px移动端冒烟检查。"
+    },
+    {
+      "num": 8,
+      "name": "最终报告及成果整理",
+      "status": "done",
+      "summary": "完成：汇总阶段1—7成果，形成reports/08-最终报告（阶段8）；明确阶段6按用户决定略过、公开资料版限制、不能下的结论与需企业核实问题；完成文档/数据/看板一致性核对；不新增来源、不补造现场数据。"
+    }
+  ],
+  "status_colors": {
+    "done": "已完成",
+    "partial": "部分完成",
+    "pending": "待开展",
+    "scaffold": "先行脚手架（未验收）",
+    "waived": "按用户决定略过"
+  },
+  "current_phase": 8,
+  "accepted_through_phase": 8,
+  "phase_gate": "项目最终阶段完成：阶段6按用户决定略过（未完成现场核实）；阶段7公开资料版完成；阶段8最终报告与成果整理完成。阶段6未做现场核实，D-01为空；项目结论均为公开资料版，非审计/投资结论；如需现场核实，可在项目结束后另行补做并重新评分。",
+  "scaffold_note": "阶段3已更新 product、sources，阶段4已更新 process、equipment、company，阶段5已更新 quality、company、sources，阶段6按用户决定略过（visit=waived，D-01为空）、sources新增B-18，阶段7已更新 advantages、看板/构建资产；阶段8更新 project 状态并形成 reports/08；market 为阶段2更新。阶段6未做现场核实，阶段7为公开资料版；dashboard 保持阶段7公开资料版构建（阶段8仅机械重建 data.js/sources.csv 以同步 project.json）。",
+  "phase2_completed_at": "2026-12-15",
+  "phase2_outputs": [
+    "reports/01-企业基本情况调查报告（阶段2草稿）.md",
+    "reports/02-行业与竞争公开资料清单（阶段2）.md"
+  ],
+  "phase3_completed_at": "2026-12-15",
+  "phase3_outputs": [
+    "reports/03-代表性药品专业研究（阶段3草稿）.md"
+  ],
+  "phase4_completed_at": "2026-12-15",
+  "phase4_outputs": [
+    "reports/04-生产工艺设备与参数整理（阶段4草稿）.md"
+  ],
+  "phase5_completed_at": "2026-12-15",
+  "phase5_outputs": [
+    "reports/05-GMP及质量管理研究（阶段5草稿）.md"
+  ],
+  "phase6_blocked_at": "2026-12-15",
+  "phase6_waived_at": "2026-12-16",
+  "phase6_waived_by_user": true,
+  "phase6_waiver_note": "用户于2026-12-16决定：无法进行实地调研，阶段6略过；D-01保持为空；后续优势评分与可视化结论均为公开资料判断，未经现场核实。",
+  "phase6_outputs": [
+    "reports/06-实地走访与数据核实（阶段6草稿）.md"
+  ],
+  "phase7_public_data_only": true,
+  "phase7_completed_at": "2026-12-16",
+  "phase7_outputs": [
+    "reports/07-数据整理与可视化验收（阶段7草稿）.md"
+  ],
+  "phase8_completed_at": "2026-12-16",
+  "phase8_public_data_only": true,
+  "phase8_outputs": [
+    "reports/08-最终报告（阶段8）.md"
+  ],
+  "phase8_note": "阶段8只做汇总、成稿与一致性核对；不新增来源、不修改评分/看板结论、不补造现场数据；阶段6按用户决定略过，D-01为空。",
+  "project_completed": true,
+  "project_completed_at": "2026-12-16",
+  "human_review_completed_at": "2026-12-16",
+  "human_review_by": "项目组（用户）",
+  "human_review_scope": "成果汇总包文件与来源台账（78条来源）",
+  "human_review_result": "全部通过，无修改",
+  "human_checked_sources": 78,
+  "field_checked_sources": 0,
+  "human_review_note": "项目组人工复查已完成（2026-12-16）；来源台账78条 human_checked=true；现场核实仍为0条，D-01为空，阶段6仍按用户决定略过；人工复查不改变研究结论。"
+}

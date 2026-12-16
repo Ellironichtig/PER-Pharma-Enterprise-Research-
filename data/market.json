@@ -1,0 +1,506 @@
+{
+  "schema": "pharma-enterprise-research/market-v1",
+  "industry_context": {
+    "pharma_manufacturing_2025": {
+      "revenue_yi": 24870.0,
+      "revenue_yoy_pct": -1.2,
+      "cost_yi": 14362.4,
+      "cost_yoy_pct": -1.3,
+      "profit_yi": 3490.0,
+      "profit_yoy_pct": 2.7,
+      "note": "国家统计局规模以上工业企业口径，2025年1—12月；不是医药工业全口径。",
+      "source": "B-15"
+    },
+    "tcm_policy": [
+      "2025年3月国务院办公厅《关于提升中药质量促进中医药产业高质量发展的意见》：质量为本、数智赋能、全产业链升级。",
+      "2025年4月工信部等七部门《医药工业数智化转型实施方案（2025—2030）》：推动研发、生产、流通、监管数字化。",
+      "2025年8月国家药监局《中药生产监督管理专门规定》（2026-03-01施行）：工艺规程、关键工艺参数、收率、验证、质量回顾、供应商审核和追溯要求进一步明确。",
+      "中成药及饮片集采扩围、OTC品种纳入集采、价格治理和渠道结构变化，对OTC企业成本控制和品牌运营提出更高要求。",
+      "2026-06-17 第四批全国中成药集采（ZCYLM-2026-1）中选结果：健胃消食片16家企业中选，江中药业未中选；湖北省自2026-09-15起执行（E-12/B-17）。"
+    ],
+    "otc_dynamics": "2025年公司OTC业务收入29.92亿元，同比下降8.39%；2026年上半年OTC收入14.19亿元，同比下降8.5%，公司称受市场竞争加剧、市场推广不及预期等因素影响（A-01/A-15）。",
+    "product_market": "健胃消食片是成熟OTC大单品，需求总体稳定但存在节假日特征；2025年公司该产品生产量、销售量均小幅下降（万盒口径）。2025H1中国零售药店终端消化系统疾病中成药销售额超107亿元、同比增长5.15%，江中健胃消食片居城市实体药店品牌第一（E-10）。",
+    "otc_market_2025": {
+      "size_yi": 3000,
+      "growth": "基本停滞",
+      "digestive_growth_pct": 6.7,
+      "new_otc_products": 225,
+      "new_otc_products_yoy_pct": 27,
+      "pharmacy_net_closures": 22000,
+      "chain_rate_pct": 62.3,
+      "fourth_batch_price_cut": "50%—55%",
+      "note": "中国非处方药物协会《2025年度中国OTC市场报告》，数据由IQVIA提供；为行业口径。",
+      "source": "E-11"
+    }
+  },
+  "financial_trend": [
+    {
+      "year": 2023,
+      "revenue": 45.532,
+      "net_profit": 7.187,
+      "note": "2023年为同一控制下企业合并追溯调整后数据"
+    },
+    {
+      "year": 2024,
+      "revenue": 44.355,
+      "net_profit": 7.882
+    },
+    {
+      "year": 2025,
+      "revenue": 42.195,
+      "net_profit": 9.067,
+      "note": "营收下降4.87%，归母净利润增长15.03%"
+    }
+  ],
+  "segment_2025": [
+    {
+      "name": "非处方药",
+      "revenue_yi": 29.92,
+      "yoy_pct": -8.39,
+      "gross_margin_pct": 75.14
+    },
+    {
+      "name": "处方药",
+      "revenue_yi": 7.2,
+      "yoy_pct": -9.15,
+      "gross_margin_pct": 41.97
+    },
+    {
+      "name": "健康消费品及其他",
+      "revenue_yi": 4.94,
+      "yoy_pct": 43.19,
+      "gross_margin_pct": 41.46
+    }
+  ],
+  "products_2025": [
+    {
+      "name": "健胃消食片",
+      "unit": "万盒",
+      "production": 16313,
+      "sales": 16489,
+      "inventory": 955,
+      "production_yoy": -1.52,
+      "sales_yoy": -2.36,
+      "inventory_yoy": -16.57
+    },
+    {
+      "name": "乳酸菌素片",
+      "unit": "万盒",
+      "production": 8619,
+      "sales": 7484,
+      "inventory": 1479,
+      "production_yoy": 4.81,
+      "sales_yoy": -8.02,
+      "inventory_yoy": 254.43
+    },
+    {
+      "name": "多维元素片",
+      "unit": "万盒",
+      "production": 710,
+      "sales": 920,
+      "inventory": 88,
+      "production_yoy": -45.47,
+      "sales_yoy": -26.64,
+      "inventory_yoy": -70.46
+    },
+    {
+      "name": "复方草珊瑚含片",
+      "unit": "万盒",
+      "production": 1590,
+      "sales": 1867,
+      "inventory": 223,
+      "production_yoy": -59.79,
+      "sales_yoy": -48.85,
+      "inventory_yoy": -55.58
+    },
+    {
+      "name": "双歧杆菌三联活菌肠溶胶囊",
+      "unit": "万盒",
+      "production": 2550,
+      "sales": 2545,
+      "inventory": 115,
+      "production_yoy": 1.21,
+      "sales_yoy": 5.18,
+      "inventory_yoy": 4.42
+    }
+  ],
+  "product_production_2025": {
+    "jianwei": {
+      "production": 16313,
+      "sales": 16489,
+      "inventory": 955,
+      "unit": "万盒"
+    },
+    "note": "产品生产/销售单位为“万盒”，不是“万片”；公司未公开规格与包装结构，不能直接换算片数，也不能据此计算产能利用率。",
+    "packaging_structure_disclosed": false
+  },
+  "rd": {
+    "2024": {
+      "investment_yi": 2.14,
+      "intensity_pct": 4.82
+    },
+    "2025": {
+      "investment_yi": 2.19,
+      "intensity_pct": 5.19
+    },
+    "patents_2025": {
+      "applications": 92,
+      "grants": 61,
+      "valid": 531
+    },
+    "rd_personnel": 507,
+    "rd_personnel_ratio_pct": 11.65
+  },
+  "peer_comparison": {
+    "basis": "公司2025年年报“同行业毛利率比较”表；除华润江中为2025年数据外，其余六家取自2024年年报。因此营收规模可看量级，毛利率和增速不宜精确横比。",
+    "rows": [
+      {
+        "name": "云南白药",
+        "revenue_yi": 400.333,
+        "industrial_gross_margin_pct": 65.93,
+        "overall_gross_margin_pct": 27.9,
+        "year": 2024
+      },
+      {
+        "name": "同仁堂",
+        "revenue_yi": 185.973,
+        "industrial_gross_margin_pct": 43.75,
+        "overall_gross_margin_pct": 43.96,
+        "year": 2024
+      },
+      {
+        "name": "华润三九",
+        "revenue_yi": 276.166,
+        "industrial_gross_margin_pct": 58.17,
+        "overall_gross_margin_pct": 51.86,
+        "year": 2024
+      },
+      {
+        "name": "康恩贝",
+        "revenue_yi": 65.152,
+        "industrial_gross_margin_pct": 53.76,
+        "overall_gross_margin_pct": 53.14,
+        "year": 2024
+      },
+      {
+        "name": "葵花药业",
+        "revenue_yi": 33.77,
+        "industrial_gross_margin_pct": 45.1,
+        "overall_gross_margin_pct": 44.89,
+        "year": 2024
+      },
+      {
+        "name": "亚宝药业",
+        "revenue_yi": 26.86,
+        "industrial_gross_margin_pct": 66.17,
+        "overall_gross_margin_pct": 51.68,
+        "year": 2024
+      },
+      {
+        "name": "华润江中",
+        "revenue_yi": 42.195,
+        "industrial_gross_margin_pct": 65.48,
+        "overall_gross_margin_pct": 65.5,
+        "year": 2025
+      }
+    ]
+  },
+  "market_position": {
+    "rank_claim": "江中牌健胃消食片连续22年获“中国非处方药产品榜”中成药·消化类第一名（企业引述中国非处方药物协会2025年度榜单，A-01/A-17）。",
+    "share_gi_otc_2023": {
+      "value": "10.8%",
+      "scope": "2023年零售市场胃肠道疾病用药中成药OTC前十品牌份额（中康CMH数据，转引自中国非处方药物协会报告）",
+      "note": "这是“胃肠道疾病用药中成药OTC”大盘中的品牌份额，不是“健胃消食片品类内”份额。",
+      "source": "E-07",
+      "verification": "仅检索摘要级核对，原报告未成功下载，建议人工复核。"
+    },
+    "share_within_jianwei_otc": {
+      "value": "95%以上",
+      "scope": "2021—2024年OTC端健胃消食片品类内市占率（米内网数据，经申万宏源研究/三个皮匠报告转引）",
+      "note": "二次转引，口径与E-07不同；不进入核心数值图表，只作为竞争格局三角验证。",
+      "source": "E-09",
+      "verification": "二次转引，可信度中低，需取得米内网原始数据。"
+    },
+    "approvals": "全国有超过40家企业持有健胃消食片批准文号（E-09，二次转引）；NMPA数据可确认其他企业持有同类批准文号（B-09）。",
+    "caveat": "不同机构对“市场份额”的分母定义不同：8.54%为消化系统疾病中成药大盘份额，88%为媒体引述的健胃消食片品类内市占率线索，10.8%为胃肠道疾病用药中成药OTC品牌份额，95%为二次转引的品类内份额；不能放在同一张图上比较。",
+    "otc_ranking_2025": {
+      "ranking_year": "2025年度",
+      "sales_year": "2024年（企业申报，含税出厂价）",
+      "jianwei_rank_in_tcm_digestive": 1,
+      "jianwei_consecutive_years": 22,
+      "company_rank": 10,
+      "sources": [
+        "E-15",
+        "A-17"
+      ],
+      "note": "榜单年度与销售额年度不同；排名依据企业申报销售额，不是独立审计数据。"
+    },
+    "share_otc_digestive_2025h1": {
+      "value": "8.54%",
+      "scope": "2025H1中国城市实体药店终端消化系统疾病中成药品牌TOP20中的份额（消化系统疾病中成药大盘口径）",
+      "note": "不是健胃消食片品类内份额；米内网数据，未取得底层数据。",
+      "source": "E-10"
+    },
+    "share_jianwei_2025_media": {
+      "value": "88%",
+      "scope": "媒体报道引述博研咨询“2025年市占率”；报道未说明分母口径",
+      "note": "原始报告未取得，仅作线索；不得与8.54%、10.8%、95%等不同口径数字直接比较。",
+      "source": "E-13"
+    },
+    "approvals_2026": {
+      "media_count": 55,
+      "third_party_mirror_count": 54,
+      "direct_nmpa_count": null,
+      "note": "媒体称国家药监局官网显示55个批文；第三方NMPA镜像显示54条同成分记录；本阶段未取得NMPA直接计数页面。",
+      "sources": [
+        "E-13",
+        "E-17"
+      ]
+    }
+  },
+  "competitive_analysis": {
+    "brand": "“江中”品牌是中国OTC消化品类强势品牌，2025年“江中”入选工信部首批中国消费名品；品牌是公司最核心的护城河之一。",
+    "channel": "公司称产品覆盖全国70余万家终端，线上线下协同；健胃消食片主要销售渠道为零售终端（A-16）。",
+    "cost": "2025年毛利率65.50%，同比提升1.53个百分点；在营收下降情况下，成本和费用控制对利润形成支撑。",
+    "product_concentration": "2025年OTC收入29.92亿元，占主营业务约71%；健胃消食片是核心大单品。品牌和单品集中度高，既带来规模，也带来对单一品类和品牌形象的依赖。",
+    "raw_material": "太子参、山药等药材价格波动会影响成本和质量；公司通过GAP基地、战略储备和采购策略管理，但2025年年报也提示药材行情波动。",
+    "competition": "健胃消食片批文众多（媒体称55个，第三方NMPA镜像54条），2026年第四批集采16家企业中选、江中未中选；主要竞争维度是品牌心智、渠道覆盖、价格/集采准入和产品质量。江中在品类内具有强势地位，但整体OTC增长承压。",
+    "quality_and_compliance": "GMP、CNAS、MES/PAT和质量体系是门槛，也是品牌信任基础；新规实施后，工艺验证、供应商审核、质量回顾和数据完整性将成为更高要求。",
+    "international": "2026年健胃消食片获澳门中成药注册，是境外注册的早期进展；当前收入贡献未公开，不能夸大为增长引擎。",
+    "otc_2025_2026h1": "2025年公司OTC收入同比下降8.39%；2026年上半年同比下降8.5%，公司归因于市场竞争加剧、市场推广不及预期。"
+  },
+  "swot": {
+    "strengths": [
+      "强势OTC品牌和渠道",
+      "成熟的固体制剂制造与智能工厂",
+      "GMP/CNAS质量体系",
+      "稳定的现金流和高分红（公司公开信息）"
+    ],
+    "weaknesses": [
+      "单品/品牌集中度高",
+      "2025年OTC收入下滑",
+      "实际商业化CPP和批数据不公开，外部难以验证工艺优势",
+      "部分质量执行证据披露有限"
+    ],
+    "opportunities": [
+      "经典名方和中药创新政策",
+      "健康消费品增长",
+      "线上渠道和品类年轻化",
+      "粤港澳/境外注册"
+    ],
+    "threats": [
+      "OTC价格与集采压力",
+      "中药材价格与质量波动",
+      "渠道结构变化",
+      "监管趋严与质量事件风险"
+    ]
+  },
+  "source_ids": [
+    "A-01",
+    "A-02",
+    "A-06",
+    "A-15",
+    "A-16",
+    "A-17",
+    "B-09",
+    "B-14",
+    "B-15",
+    "B-17",
+    "E-07",
+    "E-08",
+    "E-09",
+    "E-10",
+    "E-11",
+    "E-12",
+    "E-13",
+    "E-14",
+    "E-15",
+    "E-16",
+    "E-17",
+    "E-18",
+    "E-19",
+    "E-20",
+    "G-02"
+  ],
+  "financial_trend_h1_2026": {
+    "period": "2026-01-01至2026-06-30",
+    "revenue_yi": 19.32,
+    "revenue_yoy_pct": -9.75,
+    "net_profit_yi": 4.91,
+    "net_profit_yoy_pct": -5.92,
+    "audited": false,
+    "source": "A-15"
+  },
+  "segment_2026_h1": [
+    {
+      "name": "非处方药",
+      "revenue_yi": 14.19,
+      "revenue_yoy_pct": -8.5
+    },
+    {
+      "name": "处方药",
+      "revenue_yi": 2.77,
+      "revenue_yoy_pct": -23.12
+    },
+    {
+      "name": "健康消费品及其他",
+      "revenue_yi": 2.29,
+      "revenue_yoy_pct": 0.12
+    }
+  ],
+  "capacity_2026_eia": {
+    "source": "B-14",
+    "existing_product_scale": {
+      "健胃消食片": "22亿片/年",
+      "复方草珊瑚含片": "53亿片/年",
+      "痔康片": "4亿片/年",
+      "蠲哮片": "6亿片/年",
+      "草珊瑚含片": "12亿片/年",
+      "乳酸菌素片": "58亿片/年",
+      "合计": "155亿片/年（按表2-10逐项相加）"
+    },
+    "new_project_products": {
+      "肝纯片": "21.5亿片/年",
+      "江中DHA藻油凝胶糖果": "4.5亿粒/年"
+    },
+    "note": "2026年4月环评报告表数据，为企业提供、政府公示的现有工程产品规模/扩建产品方案；不等同于实际产量、有效产能或产能利用率，且与2019年GMP公告口径/时点不同。"
+  },
+  "procurement_2026": {
+    "round": "第四批全国中成药集采（ZCYLM-2026-1）",
+    "result_date": "2026-06-17",
+    "source": "E-12",
+    "jianwei": {
+      "product": "健胃消食片",
+      "awarded_count": 16,
+      "jiangzhong_selected": false,
+      "note": "江中药业未出现在该品种中选名单；16家为按结果表行数清点。"
+    },
+    "winners": [
+      {
+        "company": "河南蓝天药业有限公司",
+        "spec": "0.5g",
+        "pack": "40片/盒"
+      },
+      {
+        "company": "四川泰华堂制药有限公司",
+        "spec": "0.5g",
+        "pack": "36片/盒"
+      },
+      {
+        "company": "健民集团叶开泰国药(随州)有限公司",
+        "spec": "0.8g",
+        "pack": "32片/盒"
+      },
+      {
+        "company": "承德燕峰药业有限责任公司",
+        "spec": "0.5g",
+        "pack": "36片/盒"
+      },
+      {
+        "company": "悦康药业集团安徽天然制药有限公司",
+        "spec": "0.8g",
+        "pack": "32片/盒"
+      },
+      {
+        "company": "天圣制药集团股份有限公司",
+        "spec": "0.5g",
+        "pack": "36片/盒"
+      },
+      {
+        "company": "石家庄以岭药业股份有限公司",
+        "spec": "0.5g",
+        "pack": "40片/盒"
+      },
+      {
+        "company": "黑龙江葵花药业股份有限公司",
+        "spec": "0.8g",
+        "pack": "32片/盒"
+      },
+      {
+        "company": "湖北广仁药业有限公司",
+        "spec": "0.8g",
+        "pack": "32片/盒"
+      },
+      {
+        "company": "云南白药集团股份有限公司",
+        "spec": "0.5g",
+        "pack": "36片/盒"
+      },
+      {
+        "company": "安阳市华安药业有限责任公司",
+        "spec": "0.5g",
+        "pack": "100片/盒"
+      },
+      {
+        "company": "修正药业集团股份有限公司",
+        "spec": "0.8g",
+        "pack": "32片/盒"
+      },
+      {
+        "company": "广西禅方药业有限公司",
+        "spec": "0.8g",
+        "pack": "24片/盒"
+      },
+      {
+        "company": "兰州佛慈制药股份有限公司 / 江右制药(常德)有限公司",
+        "spec": "0.8g",
+        "pack": "32片/盒"
+      },
+      {
+        "company": "哈药集团中药二厂",
+        "spec": "0.8g",
+        "pack": "32片/盒"
+      },
+      {
+        "company": "乐氏同仁三门峡制药有限公司",
+        "spec": "0.5g",
+        "pack": "40片/盒"
+      }
+    ],
+    "company_response": {
+      "date": "2026-04-27",
+      "statement": "公司称健胃消食片主要销售渠道为零售终端，其他厂商集采中标影响整体可控；未给出量化影响。",
+      "source": "A-16"
+    }
+  },
+  "swot_note": "SWOT为阶段1前先行脚手架，未按阶段7验收；阶段2不更新其结论。",
+  "stage2_note": "market.json已按阶段2补充行业、集采、市场份额和企业OTC现状数据；SWOT仍为先行脚手架。不同来源的市场份额口径不同，引用时必须保留分母和期间。",
+  "competitor_approvals": [
+    {
+      "company": "云南白药集团股份有限公司",
+      "approval_number": "国药准字Z20073129",
+      "spec": "0.5g",
+      "source": "E-16",
+      "note": "云南白药官网说明书修订日期2025-09-20；2026年集采0.5g×36片中选。"
+    },
+    {
+      "company": "修正药业集团股份有限公司",
+      "approval_number": "国药准字Z20063187",
+      "spec": "0.8g",
+      "source": "E-18",
+      "note": "2026年集采0.8g×32片中选；批文号为第三方线索，待NMPA核验。"
+    },
+    {
+      "company": "健民集团叶开泰国药(随州)有限公司",
+      "approval_number": "国药准字Z20003114",
+      "spec": "0.8g",
+      "source": "E-19",
+      "note": "2026年集采0.8g×32片中选；批文号为第三方线索，待NMPA核验。"
+    },
+    {
+      "company": "哈药集团中药二厂",
+      "approval_number": "国药准字Z20093375",
+      "spec": "0.8g",
+      "source": "E-20",
+      "note": "2026年集采0.8g×32片中选；批文号为第三方NMPA镜像线索。"
+    },
+    {
+      "company": "湖南华纳大药厂股份有限公司",
+      "approval_number": null,
+      "spec": null,
+      "source": "A-07",
+      "note": "2019年公司公告将其列为健胃消食片主要生产厂家之一；2026年集采中选名单未见。"
+    }
+  ],
+  "competitor_approvals_note": "竞品批准文号/规格主要来自竞品官网、第三方数据库和2026年集采结果；未逐一从NMPA实时库核验，仅作竞争资料线索，不作为本公司产品依据。"
+}

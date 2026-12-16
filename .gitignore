@@ -1,0 +1,23 @@
+# Dependencies and generated artifacts
+node_modules/
+platform/node_modules/
+platform/dist/
+platform/public/
+platform/.npm-cache/
+platform/offline/
+platform/*.zip
+platform/tests/screenshots/
+platform/tests/e2e-summary.json
+platform/tests/offline-summary.json
+
+# Third-party evidence is intentionally not distributed in this public export.
+sources/
+
+# Local OS / log artifacts
+.DS_Store
+*.log
+*.local
+
+# Python bytecode
+__pycache__/
+*.pyc

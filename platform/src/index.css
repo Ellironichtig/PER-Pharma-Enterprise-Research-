@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --grade-a: #1f7a4d;
+  --grade-b: #1f5f9e;
+  --grade-c: #6b4fa1;
+  --grade-d: #b06f00;
+  --grade-e: #a44a1d;
+  --grade-f: #0f7a8a;
+  --grade-g: #7a8591;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+  background: #0b1622;
+  color: #16283a;
+  font-family: 'IBM Plex Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+dl,
+dd {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(15, 143, 143, 0.25);
+}
+
+:focus-visible {
+  outline: 2px solid rgba(15, 143, 143, 0.65);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-line bg-white shadow-card;
+  }
+
+  .page-title {
+    @apply text-2xl font-semibold tracking-tight text-white sm:text-[28px];
+  }
+
+  .page-subtitle {
+    @apply text-sm leading-relaxed text-slate-300;
+  }
+
+  .section-title {
+    @apply text-base font-semibold text-ink;
+  }
+
+  .kpi-label {
+    @apply text-[11px] font-semibold uppercase tracking-wider text-muted;
+  }
+
+  .field-label {
+    @apply mb-1.5 text-xs font-semibold text-ink;
+  }
+
+  .chart-caption {
+    @apply mt-1 text-[11px] leading-relaxed text-muted;
+  }
+}
+
+.source-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  background: transparent;
+  transition: filter 0.15s ease;
+}
+
+.source-chip:hover {
+  filter: brightness(0.94);
+}
+
+/* Ant Design refinements for dense research tables */
+.ant-table-wrapper .ant-table {
+  font-size: 12px;
+}
+
+.ant-table-cell {
+  vertical-align: top;
+}
+
+.ant-table-wrapper .ant-table-thead > tr > th {
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ant-drawer-title {
+  color: #16283a;
+}
+
+.ant-descriptions-item-label {
+  font-weight: 500;
+}
+
+.ant-collapse-header {
+  font-size: 13px;
+}
+
+.ant-empty-description {
+  color: #5d7286;
+}
+
+/* Charts should never introduce horizontal page scrolling on small screens */
+.echarts-for-react {
+  min-width: 0;
+}
+
+
+@media (max-width: 640px) {
+  .ant-drawer-content-wrapper {
+    max-width: 100vw !important;
+  }
+}
